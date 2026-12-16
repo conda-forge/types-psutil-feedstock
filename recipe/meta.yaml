@@ -1,5 +1,5 @@
 {% set name = "types-psutil" %}
-{% set version = "7.2.2.20261206" %}
+{% set version = "7.2.2.20261216" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: a65f97235ac33751c85cee0c5679f6aa4e70fb874b2913f6ded27e44a8b0c6b7
+  sha256: 679bd9e62e67b43f5ebcdc1f37f1442f25d5456e94a0223f156e5e2646c8101a
 
 build:
   noarch: python
